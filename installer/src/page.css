@@ -1,0 +1,44 @@
+:root{--ink:#2b2a2e;--grass:#a3c588;--deep:#3f6b4b;--sky:#bfe3e6;--nut:#ffcf87}
+*{box-sizing:border-box;margin:0}
+body{background:var(--grass);color:var(--ink);font:500 17px/1.5 ui-rounded,"SF Pro Rounded","Nunito","Trebuchet MS",system-ui,sans-serif}
+h1,h2{font-weight:900;line-height:1.1;text-wrap:balance}
+ul,dl{list-style:none;padding:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+header{position:relative;height:min(780px,100svh);min-height:640px;overflow:hidden;background:var(--sky)}
+iframe{position:absolute;left:0;top:0;width:100%;height:calc(100% + 6px);border:0}
+#card{position:relative;width:min(430px,calc(100% - 32px));margin:clamp(16px,5vh,48px) 0 0 clamp(16px,5vw,72px);padding:26px 28px 28px;background:#fff;border:3px solid var(--ink);border-radius:26px;box-shadow:0 7px 0 rgba(43,42,46,.22)}
+h1{font-size:46px;letter-spacing:-.02em}
+#lead{margin-top:8px}
+#head{font-size:20px;margin-top:22px}#text{margin-top:4px}
+#act{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+#act button{padding:11px 24px;font-weight:800;font-size:18px;background:var(--nut);border:3px solid var(--ink);border-radius:99px;box-shadow:0 4px 0 var(--ink)}
+#act button.quiet{background:#fff}
+#act button:hover{filter:brightness(1.05)}#act button:active{transform:translateY(4px);box-shadow:0 0 0 var(--ink)}
+#nuts{display:grid;grid-template-columns:repeat(10,1fr) 3.2em;gap:5px;align-items:center;width:100%}
+#nuts img{width:100%;height:30px;object-fit:contain;filter:grayscale(1) opacity(.22)}
+#nuts img.got{filter:none;animation:pop .3s}
+#nuts b{font-size:20px;text-align:right;font-variant-numeric:tabular-nums}
+@keyframes pop{40%{transform:translateY(-9px) rotate(-12deg)}}
+
+main{max-width:1200px;margin:auto;padding:8px clamp(20px,4vw,48px) 56px}
+section{margin-top:56px}
+section>h2{font-size:32px}section>p{max-width:62ch;margin-top:10px}
+#friends{display:grid;grid-template-columns:repeat(8,1fr);gap:28px 18px;margin-top:20px}
+#friends li{display:flex;flex-direction:column}
+#friends img{height:150px;width:100%;object-fit:contain;object-position:bottom center}
+#friends b{margin-top:12px;font-weight:900;font-size:18px}
+#friends span{font-size:15px;line-height:1.35}
+#live{display:grid;grid-template-columns:repeat(6,1fr);gap:20px;margin-top:24px}
+#live img{display:block;width:100%;aspect-ratio:1;border:3px solid var(--ink);border-radius:12px}
+#live span{display:block;margin-top:8px;font-weight:700;font-size:15px}
+#how{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:64px}
+#how>div{background:#f4f8ec;border:3px solid var(--ink);border-radius:22px;padding:24px 26px}
+#how h2{font-size:24px}#how p{margin-top:10px}
+#how>#screens{background:#fff}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin-top:12px}dt{font-weight:900}dd{margin:0}
+a{color:inherit;font-weight:800;text-decoration-thickness:2px;text-underline-offset:3px}
+footer{margin-top:40px;text-align:center}
+@media(max-width:900px){#friends{grid-template-columns:repeat(4,1fr)}#live{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){header{height:auto;min-height:0;padding-bottom:360px}iframe{top:auto;height:620px;bottom:-6px}#card{margin:16px auto 0}h1{font-size:40px}#friends{grid-template-columns:repeat(2,1fr)}#live{grid-template-columns:repeat(2,1fr)}#how{grid-template-columns:1fr}section>h2{font-size:27px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}

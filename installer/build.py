@@ -8,7 +8,7 @@ import base64, gzip, hashlib, json, pathlib, shutil, subprocess, sys
 HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parent; DOCS = ROOT / "docs"
 BOOT_APP0 = pathlib.Path.home() / ".platformio/packages/framework-arduinoespressif32/tools/partitions/boot_app0.bin"
 # Builds that were released before this one: [size, md5]. The page offers to update boards that have them.
-OLDER = []
+OLDER = [[3061648, "c41533ce4829426fdaae549264b2b821"]]
 uri = lambda p, kind: f"data:image/{kind};base64," + base64.b64encode(p.read_bytes()).decode()
 
 if "--compile" in sys.argv: subprocess.run(["pio", "run"], cwd=ROOT, check=True)

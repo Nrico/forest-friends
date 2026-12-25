@@ -93,7 +93,7 @@ async function install() {
       await loader.writeFlash({ fileArray, flashMode: "keep", flashFreq: "keep", flashSize: "keep", eraseAll: false, compress: true,
         reportProgress: (i, done, total) => progress(Math.floor(100 * (sizes.slice(0, i).reduce((a, b) => a + b, 0) + sizes[i] * done / total) / all)) });
       stage = "done";
-      end = () => { say("Now look at the board", "If it asks about clean edges, press any button on the board while the card has no strip of speckles. Then the animals arrive. If nothing appears, unplug it and plug it back in.", [installButton("Install on another board")]); document.querySelector("iframe").contentWindow.postMessage({ type: "cheer" }, location.origin); };
+      end = () => { say("Now look at the board", "If it shows a test card, press any button on the board while the card has no red edge. Then the animals arrive. If nothing appears, unplug it and plug it back in.", [installButton("Install on another board")]); document.querySelector("iframe").contentWindow.postMessage({ type: "cheer" }, location.origin); };
     }
   } catch (e) {
     console.error(stage, e, log.join("\n"));

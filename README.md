@@ -22,13 +22,13 @@ There's nothing to wire. The maker has a page with [specs and pins](https://www.
 
 ## Put it on your board
 
-![Three steps: plug in and install, choose the board, press a button when the test card is clean](images/steps.png)
+![Three steps: plug in and install, choose the board, watch the animals or press a button when a test card is clean](images/steps.png)
 
 1. Plug the board in with a USB-C cable that carries data. [Open the installer](https://nrico.github.io/forest-friends/) and press **Install**.
 2. Choose **USB JTAG/serial debug unit** in the browser's list and press **Connect**. The install takes about a minute.
-3. Look at the board. It shows a test card for each kind of screen it might have. Press any button on the board while the card has **clean edges**.
+3. Watch the animals arrive. If the board shows a test card first, press any button on it while the card has **no red edge**.
 
-Step 3 is there because these boards are sold with two different screens that look the same. The wrong card is black, or has a strip of speckles along one side. The board remembers your choice. To choose again, hold the right button for five seconds.
+These boards are sold with more than one kind of screen, and they look alike. The kind Forest Friends was made on is recognized by itself. On any other you get test cards, and the wrong ones are black, scrambled or have a thin red edge. The board remembers your choice. To choose again, hold the right button for five seconds. Only the first kind has been tried on a real board, so if none of the cards looks right, please open an issue.
 
 Installing replaces whatever is on the board now. The page checks that it's the right kind of board first, and asks before replacing anything it doesn't recognize.
 
